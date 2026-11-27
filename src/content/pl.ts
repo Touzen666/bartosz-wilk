@@ -2,20 +2,80 @@ import type { CvContent } from "./types";
 
 export const pl = {
   meta: {
-    title: "Bartosz Wilk — Frontend Developer",
+    title: "Bartosz Wilk — Frontend Developer | Angular, TypeScript",
     description:
-      "Frontend developer. Tworzę komercyjne aplikacje webowe w TypeScript, Angularze, RxJS, Reakcie i Next.js. Wcześniej Alior Bank.",
+      "Bartosz Wilk — frontend developer, 7+ lat. Angular, TypeScript, RxJS i rozwój AI w produktach firm. Rzeszów i Kraków, wcześniej Alior Bank.",
+    keywords: [
+      "Bartosz Wilk",
+      "frontend developer",
+      "programista frontend",
+      "Angular",
+      "TypeScript",
+      "RxJS",
+      "React",
+      "Next.js",
+      "AI",
+      "OpenAI API",
+      "Rzeszów",
+      "Kraków",
+    ],
+    portraitAlt: "Portret Bartosza Wilka, frontend developera",
   },
   kicker: "Frontend Developer · Angular · TypeScript · RxJS",
   degree: "Inżynier programista",
   summary:
     "Tworzę komercyjne aplikacje webowe w TypeScript, korzystając z Angulara i RxJS oraz z Reacta i Next.js. W Alior Banku dostarczyłem ponad 20 funkcji w aplikacjach dla zespołów banku. Tworzyłem złożone formularze i komponenty interfejsu wielokrotnego użytku zintegrowane z API w Javie. Dbam o spójność interfejsu dzięki wspólnej bibliotece komponentów, jednolitym zasadom ich użycia i testom jednostkowym.",
   highlights: [
-    { value: "4 lata 8 mies.", label: "Alior Bank" },
+    { value: "7+", label: "lat doświadczenia" },
     { value: "20+", label: "funkcji na produkcji" },
-    { value: "6", label: "klientów" },
-    { value: "B2", label: "angielski w pracy" },
+    { value: "6+", label: "klientów" },
+    { value: "B2", label: "swobodna komunikacja w pracy" },
   ],
+  sites: [
+    {
+      id: "zw",
+      name: "Złote Wynajmy",
+      host: "zlote-wynajmy.pl",
+      description: "Najem krótkoterminowy i długoterminowy. Dla tej firmy buduję frontend systemu rezerwacji.",
+    },
+    {
+      id: "bwd",
+      name: "Bartosz Wilk Development",
+      description: "Domy szeregowe i remonty pod klucz. Publiczna strona Wilk Development.",
+    },
+  ],
+  ai: {
+    kicker: "Rozwój AI",
+    title: "AI w firmach, z którymi pracuję",
+    lead: "Asystenci, wyszukiwanie w dokumentach i automatyzacje w produktach, które wdrażam: odpowiedzi dla obsługi, scoring chargebacków i tłumaczenia katalogu.",
+    tools: ["OpenAI", "Codex", "Claude", "Cursor"],
+    points: [
+      {
+        title: "Asystent",
+        text: "Czat i generator treści ze strumieniowaniem odpowiedzi.",
+      },
+      {
+        title: "Dokumenty",
+        text: "Semantyczne wyszukiwanie w dokumentach na embeddingach (RAG).",
+      },
+      {
+        title: "Obsługa",
+        text: "Sugestie i automatyczne odpowiedzi na podstawie historii rozmów i danych zamówień.",
+      },
+      {
+        title: "Chargebacki",
+        text: "Scoring ryzyka, który pomaga priorytetyzować zgłoszenia.",
+      },
+      {
+        title: "Tłumaczenia",
+        text: "Katalog, interfejs i CMS, ze sprawdzeniem znaczników HTML i zmiennych.",
+      },
+      {
+        title: "API",
+        text: "OpenAI API po stronie serwera: structured outputs i function calling.",
+      },
+    ],
+  },
   ui: {
     skip: "Przejdź do treści",
     language: "Język",
@@ -29,42 +89,51 @@ export const pl = {
     current: "Obecnie",
     footer:
       "Publiczny profil zawodowy. Dane kontaktowe służą do kontaktu w sprawie współpracy.",
+    openSite: "Otwórz stronę",
   },
   skillGroups: [
     {
-      title: "Główny stos",
+      title: "Frontend",
       items: [
         "Angular (v18+)",
         "RxJS",
         "TypeScript",
+        "React",
+        "Next.js",
         "JavaScript",
-        "HTML, CSS",
-        "REST API",
         "Reactive Forms",
+        "REST API",
+        "HTML, CSS, SCSS",
+        "Komponenty UI",
+        "Formularze i walidacja",
       ],
     },
     {
-      title: "Frontend i UI",
-      items: ["React", "Next.js", "Formularze i walidacja", "SCSS", "Komponenty UI"],
+      title: "Testy, proces i narzędzia",
+      items: ["Jasmine", "Karma", "Git", "Jira", "Confluence", "Scrum", "Przeglądy kodu"],
     },
     {
-      title: "Testy i proces",
-      items: ["Jasmine", "Karma", "Scrum", "Przeglądy kodu"],
-    },
-    {
-      title: "Narzędzia korporacyjne i AI",
-      items: ["Git", "Jira", "Confluence", "Codex, Claude, Cursor", "OpenAI API"],
+      title: "Integracje i narzędzia AI",
+      items: [
+        "OpenAI API",
+        "RAG",
+        "Embeddingi",
+        "Structured outputs",
+        "Function calling",
+        "Codex, Claude, Cursor",
+      ],
     },
   ],
   jobs: [
     {
       period: "01.2026 – obecnie",
       duration: "1 rok",
-      role: "Frontend Developer (Angular)",
+      role: "Frontend Developer (Angular, RxJS, TypeScript)",
       company: "Złote Wynajmy",
       location: "Rzeszów (zdalnie)",
       stack: ["Angular", "TypeScript", "IdoBooking", "REST API"],
       current: true,
+      siteId: "zw",
       points: [
         "Odpowiadałem za architekturę frontendu w Angularze i TypeScript. Budowałem system do obsługi najmu w czasie rzeczywistym, który pozwalał skalować kluczowe procesy.",
         "Zaprojektowałem i wdrożyłem integrację z IdoBooking. Połączyłem rezerwacje z wielu platform OTA i zapewniłem komunikację z zewnętrznymi API.",
@@ -75,13 +144,14 @@ export const pl = {
     {
       period: "01.2026 – 09.2026",
       duration: "9 miesięcy",
-      role: "Frontend / Full-stack Developer",
+      role: "Frontend / Full-stack Developer (React, Next.js)",
       company: "Bartosz Wilk Development",
       location: "Rzeszów (zdalnie)",
       contract: "Współpraca B2B, niepełny wymiar",
       stack: ["React", "Next.js", "TypeScript", "Stripe", "Meta Pixel", "CAPI", "TikTok Pixel"],
+      siteId: "bwd",
       points: [
-        "Tworzyłem i wdrażałem skalowalne aplikacje webowe w React, Next.js i TypeScript dla 6 klientów z różnych branż.",
+        "Tworzyłem i wdrażałem skalowalne aplikacje webowe w React, Next.js i TypeScript dla ponad 6 klientów z różnych branż.",
         "Współpracowałem bezpośrednio z klientami, usprawniając procesy i interfejsy na podstawie ich wymagań.",
         "Integrowałem Stripe do obsługi płatności oraz Meta Pixel, CAPI i TikTok Pixel do analityki i pomiaru kampanii.",
       ],
@@ -89,7 +159,7 @@ export const pl = {
     {
       period: "05.2021 – 12.2025",
       duration: "4 lata 8 miesięcy",
-      role: "Frontend Developer (Angular)",
+      role: "Frontend Developer (Angular, RxJS, TypeScript)",
       company: "Alior Bank S.A.",
       location: "Kraków (zdalnie)",
       stack: [
@@ -115,7 +185,7 @@ export const pl = {
     {
       period: "04.2021 – 07.2021",
       duration: "4 miesiące",
-      role: "Frontend Developer / UI Designer",
+      role: "Frontend Developer / UI Designer (Angular, RxJS, Figma)",
       company: "SIA Pietrucha Sp. z o.o.",
       location: "Poznań (zdalnie)",
       stack: ["Angular", "RxJS", "Figma", "Angular Material"],
@@ -128,7 +198,7 @@ export const pl = {
     {
       period: "2020 – 2021",
       duration: "1 rok",
-      role: "Staże frontendowe",
+      role: "Staże frontendowe (Angular, RxJS, TypeScript)",
       location: "Rzeszów",
       stack: ["Angular", "TypeScript", "RxJS", "JavaScript"],
       points: [
@@ -174,7 +244,7 @@ export const pl = {
       technologies: ["Angular", "TypeScript", "REST API", "IdoBooking"],
     },
     {
-      kicker: "Projekt autorski",
+      kicker: "Projekty autorskie",
       title: "Wielomarkowa platforma e-commerce",
       period: "01.2026 – 09.2026",
       duration: "9 miesięcy",
@@ -186,16 +256,20 @@ export const pl = {
     },
     {
       kicker: "Integracje AI",
-      title: "Funkcje AI oparte na OpenAI API",
+      title: "Asystenci AI, RAG i automatyzacja",
       period: "01.2026 – obecnie",
       duration: "1 rok",
       current: true,
       points: [
-        "Zbudowałem asystenta i generator treści ze strumieniowaniem odpowiedzi.",
-        "Wdrożyłem wyszukiwanie w dokumentach z użyciem embeddingów (RAG).",
-        "Zautomatyzowałem zadania serwerowe z użyciem structured outputs i function calling.",
+        "Zbudowałem asystenta czatowego i generator treści ze strumieniowaniem odpowiedzi w React.",
+        "Wdrożyłem semantyczne wyszukiwanie w dokumentach z użyciem embeddingów i RAG.",
+        "Zintegrowałem OpenAI API po stronie serwera (Next.js, tRPC). Użyłem structured outputs i function calling do automatyzacji zadań.",
+        "Wdrożyłem sugestie i automatyczne odpowiedzi dla obsługi klienta na podstawie historii rozmów i danych zamówień.",
+        "Dodałem scoring ryzyka chargebacków, by ułatwić priorytetyzację zgłoszeń.",
+        "Zautomatyzowałem tłumaczenia katalogu, interfejsu i treści CMS. Sprawdzałem zgodność znaczników HTML i zmiennych.",
       ],
-      technologies: ["React", "Next.js", "tRPC", "OpenAI API"],
+      technologies: ["OpenAI API", "React", "Next.js", "TypeScript", "tRPC", "JSON", "i18n"],
+      accent: true,
     },
   ],
   education: {

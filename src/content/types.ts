@@ -1,12 +1,24 @@
+export type WorkSiteId = "zw" | "bwd";
+
 export type CvContent = {
   meta: {
     title: string;
     description: string;
+    keywords: string[];
+    portraitAlt: string;
   };
   kicker: string;
   degree: string;
   summary: string;
   highlights: { value: string; label: string }[];
+  sites: { id: WorkSiteId; name: string; host?: string; description: string }[];
+  ai: {
+    kicker: string;
+    title: string;
+    lead: string;
+    tools: string[];
+    points: { title: string; text: string }[];
+  };
   ui: {
     skip: string;
     language: string;
@@ -19,6 +31,7 @@ export type CvContent = {
     contact: string;
     current: string;
     footer: string;
+    openSite: string;
   };
   skillGroups: { title: string; items: string[] }[];
   jobs: {
@@ -30,6 +43,7 @@ export type CvContent = {
     contract?: string;
     stack: string[];
     current?: boolean;
+    siteId?: WorkSiteId;
     points: string[];
   }[];
   projects: {
@@ -40,6 +54,7 @@ export type CvContent = {
     points: string[];
     technologies: string[];
     current?: boolean;
+    accent?: boolean;
   }[];
   education: {
     period: string;

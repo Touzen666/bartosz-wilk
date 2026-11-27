@@ -2,20 +2,79 @@ import type { CvContent } from "./types";
 
 export const en = {
   meta: {
-    title: "Bartosz Wilk — Frontend Developer",
+    title: "Bartosz Wilk — Frontend Developer | Angular, TypeScript",
     description:
-      "Frontend developer building production web applications in TypeScript with Angular, RxJS, React, and Next.js. Previously at Alior Bank.",
+      "Bartosz Wilk, a frontend developer with 7+ years of experience. Angular, TypeScript, RxJS, and AI features for the companies he works with. Rzeszów and Kraków, previously Alior Bank.",
+    keywords: [
+      "Bartosz Wilk",
+      "frontend developer",
+      "Angular developer",
+      "TypeScript",
+      "RxJS",
+      "React",
+      "Next.js",
+      "AI",
+      "OpenAI API",
+      "Rzeszów",
+      "Kraków",
+    ],
+    portraitAlt: "Portrait of Bartosz Wilk, frontend developer",
   },
   kicker: "Frontend Developer · Angular · TypeScript · RxJS",
   degree: "Engineering degree in computer science",
   summary:
     "I build production web applications in TypeScript using Angular and RxJS, as well as React and Next.js. At Alior Bank, I delivered 20+ features for internal teams and built complex forms and reusable UI components integrated with Java APIs. I keep interfaces consistent through a shared component library, common usage standards, and unit tests.",
   highlights: [
-    { value: "4 yrs 8 mo", label: "Alior Bank" },
+    { value: "7+", label: "years of experience" },
     { value: "20+", label: "production features" },
-    { value: "6", label: "clients" },
-    { value: "B2", label: "English at work" },
+    { value: "6+", label: "clients" },
+    { value: "B2", label: "comfortable communicating at work" },
   ],
+  sites: [
+    {
+      id: "zw",
+      name: "Złote Wynajmy",
+      host: "zlote-wynajmy.pl",
+      description: "Short-term and long-term rentals. I build the booking system frontend for this company.",
+    },
+    {
+      id: "bwd",
+      name: "Bartosz Wilk Development",
+      description: "Terraced houses and turnkey renovations. The public Wilk Development site.",
+    },
+  ],
+  ai: {
+    kicker: "AI practice",
+    title: "AI for the companies I work with",
+    lead: "Assistants, document search, and automation in the products I ship: support replies, chargeback scoring, and catalog translation.",
+    tools: ["OpenAI", "Codex", "Claude", "Cursor"],
+    points: [
+      {
+        title: "Assistant",
+        text: "A chat assistant and a content generator with streamed responses.",
+      },
+      {
+        title: "Documents",
+        text: "Semantic document search with embeddings and RAG.",
+      },
+      {
+        title: "Support",
+        text: "Reply suggestions and automated responses from conversation history and order data.",
+      },
+      {
+        title: "Chargebacks",
+        text: "Risk scoring that helps prioritize support cases.",
+      },
+      {
+        title: "Localization",
+        text: "Catalog, UI, and CMS content, with checks for HTML tags and placeholders.",
+      },
+      {
+        title: "API",
+        text: "Server-side OpenAI API with structured outputs and function calling.",
+      },
+    ],
+  },
   ui: {
     skip: "Skip to content",
     language: "Language",
@@ -28,31 +87,39 @@ export const en = {
     contact: "Contact",
     current: "Current",
     footer: "Public professional profile. Contact details are here for work enquiries.",
+    openSite: "Open site",
   },
   skillGroups: [
     {
-      title: "Core stack",
+      title: "Frontend",
       items: [
         "Angular (v18+)",
         "RxJS",
         "TypeScript",
+        "React",
+        "Next.js",
         "JavaScript",
-        "HTML, CSS",
-        "REST API",
         "Reactive Forms",
+        "REST API",
+        "HTML, CSS, SCSS",
+        "UI components",
+        "Forms and validation",
       ],
     },
     {
-      title: "Frontend and UI",
-      items: ["React", "Next.js", "Forms and validation", "SCSS", "UI components"],
+      title: "Testing, process and tools",
+      items: ["Jasmine", "Karma", "Git", "Jira", "Confluence", "Scrum", "Code reviews"],
     },
     {
-      title: "Testing and process",
-      items: ["Jasmine", "Karma", "Scrum", "Code reviews"],
-    },
-    {
-      title: "Enterprise tools and AI",
-      items: ["Git", "Jira", "Confluence", "Codex, Claude, Cursor", "OpenAI API"],
+      title: "AI integrations and tools",
+      items: [
+        "OpenAI API",
+        "RAG",
+        "Embeddings",
+        "Structured outputs",
+        "Function calling",
+        "Codex, Claude, Cursor",
+      ],
     },
   ],
   jobs: [
@@ -64,6 +131,7 @@ export const en = {
       location: "Rzeszów (Remote)",
       stack: ["Angular", "TypeScript", "IdoBooking", "REST API"],
       current: true,
+      siteId: "zw",
       points: [
         "Owned the Angular and TypeScript frontend architecture for a real-time rental management system that scaled key workflows.",
         "Designed and built the IdoBooking integration, consolidating bookings from multiple OTA platforms and connecting the system to external APIs.",
@@ -79,8 +147,9 @@ export const en = {
       location: "Rzeszów (Remote)",
       contract: "B2B contract, part-time",
       stack: ["React", "Next.js", "TypeScript", "Stripe", "Meta Pixel", "CAPI", "TikTok Pixel"],
+      siteId: "bwd",
       points: [
-        "Built and deployed scalable web apps in React, Next.js, and TypeScript for six clients across different industries.",
+        "Built and deployed scalable web apps in React, Next.js, and TypeScript for 6+ clients across different industries.",
         "Worked directly with clients to refine workflows and interfaces based on their requirements.",
         "Integrated Stripe for payments and Meta Pixel, CAPI, and TikTok Pixel for analytics and campaign tracking.",
       ],
@@ -173,7 +242,7 @@ export const en = {
       technologies: ["Angular", "TypeScript", "REST API", "IdoBooking"],
     },
     {
-      kicker: "Personal project",
+      kicker: "Personal projects",
       title: "Multi-brand e-commerce platform",
       period: "Jan 2026 – Sep 2026",
       duration: "9 months",
@@ -185,16 +254,20 @@ export const en = {
     },
     {
       kicker: "AI integrations",
-      title: "OpenAI API features",
+      title: "AI assistants, RAG and automation",
       period: "Jan 2026 – Present",
       duration: "1 year",
       current: true,
       points: [
-        "Built a chat assistant and a content generator with streamed responses.",
-        "Implemented embedding-based document retrieval (RAG).",
-        "Automated server-side tasks with structured outputs and function calling.",
+        "Built a chat assistant and content generator with streamed responses in React.",
+        "Implemented semantic document search using embeddings and RAG.",
+        "Integrated the OpenAI API server-side (Next.js, tRPC), using structured outputs and function calling to automate tasks.",
+        "Implemented reply suggestions and automated support responses based on conversation history and order data.",
+        "Added chargeback risk scoring to help prioritize cases.",
+        "Automated localization of catalog, UI, and CMS content, with validation of HTML tags and placeholders.",
       ],
-      technologies: ["React", "Next.js", "tRPC", "OpenAI API"],
+      technologies: ["OpenAI API", "React", "Next.js", "TypeScript", "tRPC", "JSON", "i18n"],
+      accent: true,
     },
   ],
   education: {

@@ -22,3 +22,9 @@ npm run dev
 3. Po podpięciu własnej domeny ustaw zmienną `NEXT_PUBLIC_SITE_URL` (na przykład `https://bartoszwilk.pl`), żeby kanoniczne adresy, sitemap i podgląd linku wskazywały domenę produkcyjną.
 
 Bez tej zmiennej strona użyje adresu, który Vercel nadaje projektowi.
+
+## SEO
+
+Strona ma kanoniczne adresy, `hreflang` dla polskiego i angielskiego, mapę `sitemap.xml`, `robots.txt`, manifest, karty Open Graph ze zdjęciem oraz dane strukturalne `Person`, `ProfilePage` i `WebSite`.
+
+Po podpięciu domeny dodaj usługę w Google Search Console i wskaż mapę `https://twoja-domena/sitemap.xml`. Wersje podglądowe Vercel nie są indeksowane.
