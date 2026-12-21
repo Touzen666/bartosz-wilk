@@ -1,0 +1,11 @@
+---
+description: bartosz-wilk commituje i pushuje wyłącznie konto Touzen666
+alwaysApply: true
+---
+
+# Konto GitHub tego repo
+
+To repozytorium należy do **Personal Projects**. Commit i push wyłącznie z konta **Touzen666**.
+
+Kategoryczny zakaz wysyłania commitów z innego konta GitHub.
+Przed commitem sprawdź `git config user.name` oraz `git remote -v`.
